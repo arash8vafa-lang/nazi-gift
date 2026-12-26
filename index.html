@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برای نازی 🌷</title>
+<style>
+:root{--pink:#f7b8cc;--rose:#d96f98;--ink:#6d4054;--cream:#fff8fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
+font-family:Tahoma,"Segoe UI",sans-serif;color:var(--ink);
+background:radial-gradient(circle at 15% 15%,#fff 0 5%,transparent 28%),
+linear-gradient(145deg,#ffeaf1,#f8c9da 55%,#fcecf3)}
+.card{width:min(100%,520px);padding:34px 26px 30px;text-align:center;
+background:rgba(255,250,252,.88);border:1px solid #fff;border-radius:28px;
+box-shadow:0 18px 55px rgba(151,75,108,.16);position:relative;overflow:hidden}
+.card:before,.card:after{content:"✿";position:absolute;color:#efb2c8;font-size:34px;opacity:.65}
+.card:before{top:14px;right:18px}.card:after{bottom:12px;left:20px}
+.kicker{font-size:12px;letter-spacing:2px;color:#b66b89}
+h1{font-size:clamp(38px,9vw,54px);margin:14px 0 8px;color:#c45f88}
+.subtitle{font-size:15px;line-height:2;color:#8b6174;margin:0 auto 20px;max-width:360px}
+.flower{font-size:48px;margin:10px 0}
+button{border:0;border-radius:999px;padding:14px 25px;background:#d8759b;color:white;
+font-size:15px;font-weight:bold;cursor:pointer;box-shadow:0 8px 18px #d8759b44}
+button:hover{background:#c9638b}
+.letter{display:none;margin-top:24px;padding:22px 18px;border-radius:20px;
+background:#fff0f5;border:1px solid #f5d2df;text-align:right;line-height:2.25;font-size:15px}
+.letter.show{display:block;animation:appear .5s ease}
+.sign{text-align:left;color:#c45f88;font-weight:bold;margin-top:16px}
+.small{font-size:12px;color:#b27d93;margin-top:24px}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="kicker">یک سورپرایز کوچیک</div>
+  <div class="flower">🌷</div>
+  <h1>نازی</h1>
+  <p class="subtitle">این صفحه کوچیک رو فقط برای تو ساختم؛<br>امیدوارم لبخند کوچیکی روی لبت بیاره. 💗</p>
+  <button id="open" type="button">یه پیام برام داری؟</button>
+  <section class="letter" id="letter" aria-live="polite">
+    نازی، شاید آشنایی‌مون از پشت یه صفحه شروع شده باشه، اما بعضی آدما حتی از دور هم می‌تونن روز آدم رو قشنگ‌تر کنن.<br>
+    خوشحالم که باهات آشنا شدم و امیدوارم همیشه دلت خوش و روزهات پر از اتفاق‌های خوب باشه. این فقط یه یادگاری کوچیکه برای اینکه بدونی بودنت ارزشمنده. 🌸
+    <div class="sign">از طرف آرش 💗</div>
+  </section>
+  <div class="small">با آرزوی بهترین‌ها برای تو ✨</div>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',function(){
+  document.getElementById('letter').classList.add('show');
+  this.textContent='امیدوارم خوشت اومده باشه 💗';
+});
+</script>
+</body>
+</html>
