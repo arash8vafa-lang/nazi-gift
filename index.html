@@ -1,59 +1,43 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>سورپرایز نازی 💗</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#210b2c"><title>برای نازی 💗</title>
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#170719;font-family:Tahoma,Arial,sans-serif}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:0;overflow-x:hidden}
-.stage{position:relative;width:min(100vw,1536px);line-height:0;overflow:hidden;background:#210b24}
-.hero{display:block;width:100%;height:auto}
-.open-hotspot{position:absolute;left:70.5%;top:64.5%;width:23%;height:13%;border:0;border-radius:60px;background:transparent;cursor:pointer}
-.open-hotspot:focus-visible{outline:3px solid white;outline-offset:4px}
-.letter-layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:5%;background:rgba(20,3,25,.18);opacity:0;visibility:hidden;transition:opacity .5s ease,visibility .5s}
-.letter{width:min(530px,82%);position:relative;line-height:1.9;text-align:center;color:#713052;padding:30px 25px 25px;border:2px solid #ff9bd0;border-radius:24px;background:linear-gradient(145deg,#fffafd,#ffd9ed);box-shadow:0 0 28px #ff4caeaa,0 18px 55px #08000b88;transform:translateY(90px) scale(.72);opacity:0;transition:transform .95s cubic-bezier(.16,.85,.22,1),opacity .6s}
-.letter:before{content:"";position:absolute;inset:8px;border:1px solid #f2a5ca;border-radius:17px;pointer-events:none}
-.letter h2{margin:0 0 10px;color:#c12d7a;font-size:clamp(21px,4vw,30px)}
-.letter p{margin:0;font-size:clamp(14px,2vw,17px);line-height:2.1}
-.signature{margin-top:14px;color:#c12d7a;font-weight:bold}
-.close{margin-top:18px;border:0;border-radius:30px;padding:10px 23px;background:#d83c8d;color:white;font-weight:bold;font-size:14px;cursor:pointer}
-.stage.show-letter .letter-layer{opacity:1;visibility:visible}
-.stage.show-letter .letter{transform:translateY(0) scale(1);opacity:1}
-@media(max-width:600px){
- body{align-items:flex-start}
- .stage{width:100vw}
- .open-hotspot{left:69%;top:65%;width:25%;height:12%}
- .letter-layer{padding:4%}
- .letter{width:88%;padding:22px 17px 18px}
-}
-</style>
-</head>
-<body>
-<main class="stage" id="stage">
-  <img class="hero" src="hero.png" alt="صفحه سورپرایز صورتی نازی با جعبه هدیه درخشان">
-  <button class="open-hotspot" id="open" aria-label="باز کردن سورپرایز"></button>
-  <section class="letter-layer" id="letterLayer" aria-hidden="true">
-    <article class="letter">
-      <h2>برای نازی 🌷</h2>
-      <p>امیدوارم روزهات پر از اتفاق‌های قشنگ، دلت پر از آرامش و لبخندت همیشه موندگار باشه. این سورپرایز کوچیک رو ساختم تا بهت یادآوری کنم که دوستی ارزشمند و بودنت قابل‌قدردانیه. امیدوارم همیشه بهترین‌ها سر راهت قرار بگیره.</p>
-      <div class="signature">از طرف آرش 💗</div>
-      <button class="close" id="close">برگشت به سورپرایز</button>
-    </article>
-  </section>
-</main>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#17091e;font-family:Tahoma,Arial,sans-serif}
+body{min-height:100vh;display:grid;place-items:center}
+.app{position:relative;width:min(100vw,1500px);overflow:hidden;line-height:0;background:#210b2c;box-shadow:0 0 70px #e35ca944}
+.cover{display:block;width:100%;height:auto}
+.trigger{position:absolute;left:70%;top:64.5%;width:24%;height:13%;border:0;background:transparent;border-radius:50px;cursor:pointer}
+.trigger:focus-visible{outline:3px solid white;outline-offset:4px}
+.veil{position:absolute;inset:0;display:grid;place-items:center;padding:18px;background:#14041c55;opacity:0;visibility:hidden;transition:.45s}
+.card{width:min(560px,88%);position:relative;line-height:1.9;text-align:center;padding:clamp(22px,5vw,38px);border-radius:25px;border:2px solid #f5a6ce;background:linear-gradient(145deg,#fffaff,#ffe1f0 65%,#fbd0e6);box-shadow:0 0 35px #ff7cbd99,0 25px 70px #08000bbd;transform:translateY(130px) scale(.65);opacity:0;transition:transform 1s cubic-bezier(.16,.85,.2,1),opacity .6s}
+.card:before{content:"";position:absolute;inset:8px;border:1px solid #efacd0;border-radius:18px;pointer-events:none}
+.eyebrow{font-size:12px;letter-spacing:2px;color:#bd6c96;margin:0 0 8px}
+h1{font-size:clamp(22px,4.8vw,32px);line-height:1.5;color:#b42f76;margin:0 0 12px}
+.message{font-size:clamp(14px,2.4vw,17px);line-height:2.05;margin:0;color:#70445c}
+.message p{margin:0 0 9px}.sign{font-size:16px;font-weight:bold;color:#bd347a;margin-top:12px}
+.close{margin-top:16px;border:0;border-radius:30px;padding:11px 22px;background:linear-gradient(135deg,#ee83b5,#ce438b);color:white;font-weight:bold;font-size:14px;cursor:pointer}
+.app.open .veil{opacity:1;visibility:visible}.app.open .card{transform:translateY(0) scale(1);opacity:1}
+@media(max-width:600px){body{align-items:start}.app{width:100vw}.trigger{left:69%;top:64%;width:26%;height:14%}.veil{padding:10px}.card{width:96%;padding:20px 16px}.message{line-height:1.95}}
+</style></head>
+<body><main class="app" id="app">
+<img class="cover" src="first-screen.png" alt="سورپرایز صورتی با جعبه هدیه درخشان">
+<button class="trigger" id="open" aria-label="باز کردن سورپرایز"></button>
+<section class="veil" id="veil" aria-hidden="true"><article class="card">
+<p class="eyebrow">A LITTLE NOTE FOR YOU ✦</p>
+<h1>نازی جان... 💗</h1>
+<div class="message">
+<p>اول از همه می‌خوام یه چیزی بهت بگم؛ غصه‌ی آدمایی که رفتن رو نخور. بعضیا قراره فقط یه تیکه از مسیر زندگیمون باشن، نه تمام مسیرمون. رفتن بعضیا شاید ناراحت‌کننده باشه، ولی قرار نیست ارزش آدم‌هایی که هنوز کنارت هستن رو کم کنه.</p>
+<p>راستش نمی‌دونم این آشنایی چقدر قراره ادامه داشته باشه، ولی می‌دونم همین مدت کوتاه هم کلی لحظه و حس قشنگ داشته. خوشحالم که باهات آشنا شدم و امیدوارم این دوستی پر از خنده، حرفای طولانی، خاطره‌های خوب و روزای قشنگ‌تر باشه.</p>
+<p>فقط یادت نره که لازم نیست همیشه قوی باشی یا وانمود کنی حالت خوبه. امیدوارم هر وقت دلت گرفت، دوباره خیلی زود دلیلی برای لبخند زدن پیدا کنی.</p>
+<p>مراقب خودت باش، چون آدمی هستی که لایق اتفاقای قشنگه.</p>
+<p><strong>خوشحالم که توی مسیرم باهات آشنا شدم.</strong></p>
+</div><div class="sign">از طرف آرش 💗</div>
+<button class="close" id="close">برگشت به جعبه هدیه</button>
+</article></section></main>
 <script>
-const stage=document.getElementById('stage');
-const layer=document.getElementById('letterLayer');
-document.getElementById('open').addEventListener('click',()=>{
- stage.classList.add('show-letter');
- layer.setAttribute('aria-hidden','false');
-});
-document.getElementById('close').addEventListener('click',()=>{
- stage.classList.remove('show-letter');
- layer.setAttribute('aria-hidden','true');
-});
-</script>
-</body>
-</html>
+const app=document.getElementById('app'),veil=document.getElementById('veil');
+document.getElementById('open').addEventListener('click',()=>{app.classList.add('open');veil.setAttribute('aria-hidden','false')});
+document.getElementById('close').addEventListener('click',()=>{app.classList.remove('open');veil.setAttribute('aria-hidden','true')});
+</script></body></html>
